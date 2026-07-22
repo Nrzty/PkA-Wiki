@@ -1,0 +1,11 @@
+{
+    "name": "nrzty/pka-wiki",
+    "description": "PkA Wiki SaaS & Pokédex Hub",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
