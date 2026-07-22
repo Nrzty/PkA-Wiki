@@ -5,11 +5,11 @@ $activeTab = $activeTab ?? 'dashboard';
 <!-- Clean 2D SaaS Sidebar Navigation with PkA Wiki Branding & Production-Ready Relative Links -->
 <aside class="saas-sidebar">
 
-    <!-- PkA Wiki Brand Header with Prominent Zekrom Pixel Art Icon -->
+    <!-- PkA Wiki Brand Header with Prominent 60x60px Zekrom Pixel Art Icon -->
     <div class="saas-sidebar-brand"
         style="padding: 18px 20px; border-bottom: 1px solid var(--pk-border-color); display: flex; align-items: center; gap: 14px; margin-bottom: 16px;">
         <!-- Prominent Zekrom Pixel Art Image (60x60px) -->
-        <img src="/HuntAnalyzer/public/assets/images/zekrom.png?v=4" alt="Zekrom Pixel Art" style="width: 60px; height: 60px; object-fit: contain; image-rendering: pixelated; filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.7)); flex-shrink: 0;">
+        <img src="/assets/images/zekrom.png?v=4" alt="Zekrom Pixel Art" style="width: 60px; height: 60px; object-fit: contain; image-rendering: pixelated; filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.7)); flex-shrink: 0;">
         <div>
             <div style="font-family: var(--font-pixel-heading); font-size: 19px; font-weight: 700; color: var(--pk-yellow-gold); letter-spacing: 0.5px; line-height: 1.1;">
                 PkA Wiki

@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             try {
-                const response = await fetch('/HuntAnalyzer/public/api/import.php', {
+                const response = await fetch('/api/import.php', {
                     method: 'POST',
                     body: formData
                 });
@@ -181,5 +181,5 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    console.log("HuntAnalyzer 2D C-Gear Dropzone Upload initialized.");
+    console.log("PkA Wiki 2D C-Gear Dropzone Upload initialized.");
 });

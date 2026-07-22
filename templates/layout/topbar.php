@@ -56,6 +56,6 @@
 function updateFilters() {
     const charToken = document.getElementById('charSelect').value;
     const periodDays = document.getElementById('periodSelect').value;
-    window.location.href = `/HuntAnalyzer/public/?c=${encodeURIComponent(charToken)}&p=${encodeURIComponent(periodDays)}`;
+    window.location.href = `?c=${encodeURIComponent(charToken)}&p=${encodeURIComponent(periodDays)}`;
 }
 </script>

@@ -7,11 +7,11 @@
     <title><?= htmlspecialchars($title ?? 'PkA Wiki') ?></title>
 
     <!-- Zekrom Pixel Art Favicon for Browser Tab (Sharp High Res Icon) -->
-    <link rel="icon" type="image/png" sizes="32x32 48x48 64x64" href="/HuntAnalyzer/public/assets/images/zekrom.png?v=4">
-    <link rel="shortcut icon" type="image/png" sizes="32x32 48x48 64x64" href="/HuntAnalyzer/public/assets/images/zekrom.png?v=4">
-    <link rel="apple-touch-icon" sizes="180x180" href="/HuntAnalyzer/public/assets/images/zekrom.png?v=4">
+    <link rel="icon" type="image/png" sizes="32x32 48x48 64x64" href="/assets/images/zekrom.png?v=4">
+    <link rel="shortcut icon" type="image/png" sizes="32x32 48x48 64x64" href="/assets/images/zekrom.png?v=4">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/zekrom.png?v=4">
 
-    <link rel="stylesheet" href="/HuntAnalyzer/public/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
 </head>
 
 <body>
