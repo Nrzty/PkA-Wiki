@@ -1,0 +1,192 @@
+/* ==========================================
+   POKÉMON GEN 5 COMPONENTS & HUD STYLES
+   ========================================== */
+
+/* Trainer Card Header / HUD */
+.trainer-card-wrapper {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 16px;
+    align-items: center;
+    background: linear-gradient(135deg, #131b2e 0%, #0d1526 100%);
+    border: 3px solid #00f0ff;
+    padding: 16px;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+}
+
+.trainer-avatar-box {
+    width: 64px;
+    height: 64px;
+    background: var(--pk-bg-card-inner);
+    border: 2px solid var(--pk-cyan-exp);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.trainer-info h2 {
+    font-family: var(--font-pixel-heading);
+    font-size: 20px;
+    color: #ffffff;
+    text-shadow: 2px 2px 0 #000;
+}
+
+.trainer-info .subtitle {
+    color: var(--pk-cyan-exp);
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+/* Battle Stats Bar (HP / EXP Style) */
+.stat-bar-container {
+    margin-bottom: 14px;
+}
+
+.stat-bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-pixel-heading);
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.stat-bar-outer {
+    height: 18px;
+    background: #050b14;
+    border: 2px solid #334155;
+    padding: 2px;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-bar-fill {
+    height: 100%;
+    width: 0%;
+    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 1px;
+}
+
+.stat-bar-fill.exp {
+    background: linear-gradient(90deg, #00b4d8 0%, #00f0ff 100%);
+    box-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+}
+
+.stat-bar-fill.profit {
+    background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%);
+    box-shadow: 0 0 8px rgba(34, 197, 94, 0.6);
+}
+
+.stat-bar-fill.waste {
+    background: linear-gradient(90deg, #e11d48 0%, #f43f5e 100%);
+    box-shadow: 0 0 8px rgba(244, 63, 94, 0.6);
+}
+
+.stat-bar-fill.gold {
+    background: linear-gradient(90deg, #d97706 0%, #fbbf24 100%);
+    box-shadow: 0 0 8px rgba(251, 191, 36, 0.6);
+}
+
+/* Grid Layout for Pokédex Criaturas & Mochila Loot */
+.pokedex-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 380px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.pokedex-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--pk-bg-card-inner);
+    border: 1px solid #1e2942;
+    padding: 10px 14px;
+    border-left: 4px solid var(--pk-cyan-exp);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.pokedex-item:hover {
+    transform: translateX(4px);
+    border-left-color: var(--pk-yellow-gold);
+    background: #111a2e;
+}
+
+.pokedex-name {
+    font-family: var(--font-pixel-heading);
+    font-size: 13px;
+    color: #e2e8f0;
+}
+
+.pokedex-count {
+    font-family: var(--font-pixel-numbers);
+    font-size: 22px;
+    color: var(--pk-yellow-gold);
+}
+
+/* Item Grid (Mochila / Bag) */
+.bag-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+    max-height: 380px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.bag-item-card {
+    background: var(--pk-bg-card-inner);
+    border: 2px solid #1e2942;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.bag-item-card:hover {
+    border-color: var(--pk-yellow-gold);
+    box-shadow: 0 0 10px rgba(251, 191, 36, 0.2);
+}
+
+.bag-item-qty {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    background: var(--pk-cyan-exp);
+    color: #000;
+    font-family: var(--font-pixel-heading);
+    font-size: 10px;
+    padding: 1px 6px;
+    font-weight: bold;
+    border-radius: 2px;
+}
+
+.bag-item-name {
+    font-family: var(--font-pixel-heading);
+    font-size: 12px;
+    color: #f1f5f9;
+    margin-top: 12px;
+    margin-bottom: 6px;
+}
+
+.bag-item-value {
+    font-family: var(--font-pixel-numbers);
+    font-size: 18px;
+    color: var(--pk-yellow-gold);
+}
+
+/* Custom Scrollbar Gen 5 */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: var(--pk-bg-dark);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--pk-bg-accent);
+    border: 1px solid var(--pk-cyan-exp);
+}

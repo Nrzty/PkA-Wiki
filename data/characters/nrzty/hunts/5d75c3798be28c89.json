@@ -1,0 +1,41 @@
+{
+    "id": "5d75c3798be28c89",
+    "character": "Nrzty",
+    "sessionStart": 1784756988,
+    "exportedAt": 1784757032,
+    "durationSeconds": 44,
+    "duration": "00:00:44",
+    "balance": 288,
+    "totalExperience": 0,
+    "spent": 0,
+    "loot": 288,
+    "totalDamage": 104562,
+    "damagePerHour": 8555073,
+    "xpPerHour": 0,
+    "lootPerHour": 23564,
+    "spentPerHour": 0,
+    "balancePerHour": 23564,
+    "lootItems": [],
+    "creatures": [
+        {
+            "creatureName": "Pidgeotto",
+            "lookType": 18,
+            "kills": 1,
+            "totalDamage": 16550,
+            "damagePerKill": 16550
+        },
+        {
+            "creatureName": "Ariados",
+            "lookType": 263,
+            "kills": 8,
+            "totalDamage": 88012,
+            "damagePerKill": 11002
+        }
+    ],
+    "uniqueItemTypes": 0,
+    "totalItemsDropped": 0,
+    "itemizedValueSum": 0,
+    "totalLootGp": 288,
+    "uniqueCreatureTypes": 2,
+    "totalCreaturesKilled": 9
+}

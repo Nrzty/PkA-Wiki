@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "duration": "02:12:32",
+    "character": "Nrzty",
+    "durationSeconds": 7952,
+    "sessionStart": 1784689562,
+    "exportedAt": 1784697514
+  },
+  "summary": {
+    "balance": 301755,
+    "totalExperience": 2384720,
+    "spent": 198300,
+    "loot": 500055,
+    "totalDamage": 75143771
+  },
+  "rates": {
+    "damagePerHour": 34018810,
+    "xpPerHour": 1079602,
+    "lootPerHour": 226383,
+    "spentPerHour": 89774,
+    "balancePerHour": 136609
+  },
+  "loot": {
+    "items": [
+      {
+        "count": 43,
+        "itemClientId": 37859,
+        "maxValue": 3000,
+        "itemName": "Earth Stone",
+        "minValue": 3000,
+        "avgValue": 3000,
+        "totalValue": 129000
+      },
+      {
+        "count": 19,
+        "itemClientId": 37858,
+        "maxValue": 3000,
+        "itemName": "Rock Stone",
+        "minValue": 3000,
+        "avgValue": 3000,
+        "totalValue": 57000
+      },
+      {
+        "count": 2,
+        "itemClientId": 36816,
+        "maxValue": 0,
+        "itemName": "Arcane Ground Orb",
+        "minValue": 0,
+        "avgValue": 0,
+        "totalValue": 0
+      },
+      {
+        "count": 1,
+        "itemClientId": 36149,
+        "maxValue": 2500,
+        "itemName": "Golden Drill",
+        "minValue": 2500,
+        "avgValue": 2500,
+        "totalValue": 2500
+      },
+      {
+        "count": 1,
+        "itemClientId": 41589,
+        "maxValue": 0,
+        "itemName": "Arcane Shard",
+        "minValue": 0,
+        "avgValue": 0,
+        "totalValue": 0
+      },
+      {
+        "count": 1,
+        "itemClientId": 41614,
+        "maxValue": 0,
+        "itemName": "Arcane Shard",
+        "minValue": 0,
+        "avgValue": 0,
+        "totalValue": 0
+      }
+    ],
+    "uniqueItemTypes": 6,
+    "totalLootGp": 500055,
+    "itemizedValueSum": 188500,
+    "totalItemsDropped": 67
+  },
+  "damage": {
+    "uniqueCreatureTypes": 3,
+    "totalCreaturesKilled": 2293,
+    "totalDamage": 75143771,
+    "creatures": [
+      {
+        "creatureName": "Rhydon",
+        "lookType": 113,
+        "kills": 2060,
+        "totalDamage": 63801185,
+        "damagePerKill": 30971
+      },
+      {
+        "creatureName": "Shiny Rhydon",
+        "lookType": 615,
+        "kills": 28,
+        "totalDamage": 2811421,
+        "damagePerKill": 100408
+      },
+      {
+        "creatureName": "Golem",
+        "lookType": 77,
+        "kills": 205,
+        "totalDamage": 8531165,
+        "damagePerKill": 41615
+      }
+    ]
+  }
+}

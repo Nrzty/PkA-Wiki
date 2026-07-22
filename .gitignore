@@ -1,0 +1,6 @@
+# Git Ignore for PkA Wiki Project
+.gemini/
+*.log
+tmp/
+.vscode/
+.idea/

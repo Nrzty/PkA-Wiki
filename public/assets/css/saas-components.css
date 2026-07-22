@@ -1,0 +1,306 @@
+/* ==========================================
+   POKÉMON GEN 5 (UNOVA) SAAS COMPONENTS
+   ========================================== */
+
+/* Clean 2D Sidebar */
+.saas-sidebar {
+    background: var(--pk-bg-sidebar);
+    border-right: 2px solid var(--pk-border-color);
+    padding: 20px 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.saas-nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.saas-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 2px;
+    color: var(--pk-text-body);
+    font-family: var(--font-pixel-heading);
+    font-size: 11px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: all 0.15s ease;
+}
+
+.saas-nav-link:hover {
+    background: var(--pk-bg-card);
+    color: var(--pk-cyan-exp);
+    border-color: var(--pk-border-color);
+}
+
+.saas-nav-link.active {
+    background: linear-gradient(90deg, rgba(0, 240, 255, 0.15) 0%, transparent 100%);
+    color: var(--pk-cyan-exp);
+    border-left: 3px solid var(--pk-cyan-exp);
+    border-color: rgba(0, 240, 255, 0.2);
+}
+
+/* Topbar Header */
+.saas-topbar {
+    background: var(--pk-bg-sidebar);
+    border-bottom: 2px solid var(--pk-border-color);
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.saas-character-select {
+    background: var(--pk-bg-input);
+    border: 1px solid var(--pk-cyan-exp);
+    color: var(--pk-text-heading);
+    padding: 6px 12px;
+    border-radius: 2px;
+    font-family: var(--font-pixel-heading);
+    font-size: 11px;
+    outline: none;
+    cursor: pointer;
+}
+
+/* 1920x1080 RESPONSIVE METRIC GRID */
+.saas-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+}
+
+@media (max-width: 1280px) {
+    .saas-metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .saas-metrics-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Battle HUD Metric Cards */
+.metric-card {
+    background: var(--pk-bg-card);
+    border: 2px solid var(--pk-border-color);
+    border-radius: 4px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    box-shadow: var(--pk-box-shadow);
+}
+
+.metric-card:hover {
+    border-color: var(--pk-cyan-exp);
+}
+
+.metric-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+    min-width: 0;
+}
+
+.metric-label {
+    font-family: var(--font-pixel-heading);
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--pk-text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.metric-value {
+    font-family: var(--font-pixel-numbers);
+    font-size: 30px;
+    line-height: 1;
+    font-weight: 700;
+    color: var(--pk-text-heading);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 4px 0;
+}
+
+.metric-sub {
+    font-family: var(--font-pixel-body);
+    font-size: 11px;
+    color: var(--pk-text-body);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* HP / EXP Status Bars */
+.metric-bar-outer {
+    height: 10px;
+    background: var(--pk-bg-card-inner);
+    border: 1px solid #1e2e4a;
+    padding: 1px;
+    border-radius: 2px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.metric-bar-fill {
+    height: 100%;
+    width: 0%;
+    transition: width 1s ease;
+    border-radius: 1px;
+}
+
+.metric-bar-fill.exp {
+    background: linear-gradient(90deg, #00b4d8 0%, #00f0ff 100%);
+    box-shadow: 0 0 6px rgba(0, 240, 255, 0.7);
+}
+
+.metric-bar-fill.profit {
+    background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%);
+    box-shadow: 0 0 6px rgba(34, 197, 94, 0.7);
+}
+
+.metric-bar-fill.waste {
+    background: linear-gradient(90deg, #e11d48 0%, #f43f5e 100%);
+    box-shadow: 0 0 6px rgba(244, 63, 94, 0.7);
+}
+
+.metric-bar-fill.gold {
+    background: linear-gradient(90deg, #d97706 0%, #fbbf24 100%);
+    box-shadow: 0 0 6px rgba(251, 191, 36, 0.7);
+}
+
+.metric-bar-fill.purple {
+    background: linear-gradient(90deg, #7c3aed 0%, #a855f7 100%);
+    box-shadow: 0 0 6px rgba(168, 85, 247, 0.7);
+}
+
+/* Data Tables */
+.saas-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.saas-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.saas-table th {
+    background: var(--pk-bg-card-inner);
+    color: var(--pk-cyan-exp);
+    font-family: var(--font-pixel-heading);
+    font-size: 10px;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    border-bottom: 2px solid var(--pk-border-color);
+}
+
+.saas-table td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #141e30;
+    font-size: 13px;
+}
+
+.saas-table tr:hover td {
+    background: var(--pk-bg-card-inner);
+}
+
+/* Modal Dialog */
+.saas-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.saas-modal-backdrop.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.saas-modal {
+    background: var(--pk-bg-card);
+    border: 2px solid var(--pk-cyan-exp);
+    border-radius: 4px;
+    width: 90%;
+    max-width: 600px;
+    padding: 24px;
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+}
+
+.saas-textarea {
+    width: 100%;
+    height: 160px;
+    background: var(--pk-bg-card-inner);
+    border: 1px solid var(--pk-border-color);
+    border-radius: 2px;
+    color: var(--pk-text-heading);
+    font-family: var(--font-pixel-body);
+    font-size: 12px;
+    padding: 10px;
+    outline: none;
+    margin: 8px 0 16px 0;
+    resize: vertical;
+}
+
+.saas-textarea:focus {
+    border-color: var(--pk-cyan-exp);
+}
+
+/* CUSTOM 2D C-GEAR FILE DROPZONE STYLING */
+.pk-file-dropzone {
+    background: var(--pk-bg-card-inner);
+    border: 2px dashed var(--pk-border-color);
+    border-radius: 4px;
+    padding: 28px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin: 8px 0 16px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.pk-file-dropzone:hover,
+.pk-file-dropzone.dragover {
+    border-color: var(--pk-cyan-exp);
+    background: rgba(0, 240, 255, 0.05);
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+}
+
+.pk-file-dropzone.has-file {
+    border-color: var(--pk-green-hp);
+    background: rgba(34, 197, 94, 0.08);
+}
+
+.pk-file-dropzone-btn {
+    pointer-events: none;
+}

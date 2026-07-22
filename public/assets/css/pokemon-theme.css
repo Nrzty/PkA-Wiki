@@ -1,0 +1,104 @@
+/* ==========================================
+   POKÉMON GEN 5 (UNOVA) DESIGN SYSTEM / TOKENS
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&family=DotGothic16&family=Share+Tech+Mono&display=swap');
+
+:root {
+    /* Color Palette (Gen 5 C-Gear & Battle HUD) */
+    --pk-bg-dark: #0a0f1d;
+    --pk-bg-card: #131b2e;
+    --pk-bg-card-inner: #0b1220;
+    --pk-bg-accent: #1e2942;
+    
+    /* Neon Accents */
+    --pk-cyan-exp: #00f0ff;
+    --pk-green-hp: #22c55e;
+    --pk-yellow-gold: #fbbf24;
+    --pk-red-waste: #f43f5e;
+    --pk-purple-special: #a855f7;
+    
+    /* Text Colors */
+    --pk-text-main: #f8fafc;
+    --pk-text-muted: #94a3b8;
+    --pk-text-dim: #64748b;
+
+    /* Pixel Fonts */
+    --font-pixel-heading: 'Silkscreen', 'DotGothic16', monospace;
+    --font-pixel-numbers: 'VT323', 'Share Tech Mono', monospace;
+    --font-pixel-body: 'Share Tech Mono', monospace;
+
+    /* Pixel Shadow & Border Helpers */
+    --pixel-border-color: #00f0ff;
+    --pixel-box-shadow: 
+        0 -4px 0 -2px var(--pk-bg-dark),
+        0 4px 0 -2px var(--pk-bg-dark),
+        -4px 0 0 -2px var(--pk-bg-dark),
+        4px 0 0 -2px var(--pk-bg-dark),
+        0 0 0 2px var(--pk-cyan-exp);
+}
+
+/* Reset & Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--pk-bg-dark);
+    color: var(--pk-text-main);
+    font-family: var(--font-pixel-body);
+    font-size: 15px;
+    line-height: 1.5;
+    background-image: 
+        radial-gradient(circle at 50% 0%, rgba(0, 240, 255, 0.08) 0%, transparent 60%),
+        linear-gradient(rgba(10, 15, 29, 0.95), rgba(10, 15, 29, 0.98));
+    min-height: 100vh;
+}
+
+/* Typography Utility */
+.font-pixel-title {
+    font-family: var(--font-pixel-heading);
+    letter-spacing: 1px;
+}
+
+.font-pixel-number {
+    font-family: var(--font-pixel-numbers);
+    letter-spacing: 1px;
+}
+
+/* 2D Retro Bevel Container */
+.pk-box {
+    background: var(--pk-bg-card);
+    border: 3px solid #1e2942;
+    border-radius: 4px;
+    box-shadow: 
+        inset 2px 2px 0 rgba(255, 255, 255, 0.1),
+        inset -2px -2px 0 rgba(0, 0, 0, 0.4),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+    position: relative;
+    padding: 16px;
+}
+
+.pk-box-header {
+    background: linear-gradient(90deg, #1e2942 0%, #111827 100%);
+    border-bottom: 2px solid var(--pk-cyan-exp);
+    padding: 8px 12px;
+    margin: -16px -16px 16px -16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pk-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    font-family: var(--font-pixel-heading);
+    font-size: 11px;
+    text-transform: uppercase;
+    background: var(--pk-bg-accent);
+    color: var(--pk-cyan-exp);
+    border: 1px solid var(--pk-cyan-exp);
+    border-radius: 2px;
+}

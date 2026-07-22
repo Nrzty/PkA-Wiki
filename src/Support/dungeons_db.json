@@ -1,0 +1,365 @@
+{
+  "dungeons": [
+    {
+      "name": "The Bone Graveyard",
+      "location": "https://imgur.com/a/bxWbOIL",
+      "mobs": [
+        "Cubone",
+        "Rhydon",
+        "Marowak"
+      ]
+    },
+    {
+      "name": "The Steel Forest",
+      "location": "https://imgur.com/a/DNwqsCH",
+      "mobs": [
+        "Pineco",
+        "Forretress",
+        "Scizor"
+      ]
+    },
+    {
+      "name": "The Toxic Swamp",
+      "location": "https://imgur.com/a/aKs3fNp",
+      "mobs": [
+        "Grimer",
+        "Muk",
+        "Toxicroak"
+      ]
+    },
+    {
+      "name": "The Fairy Garden",
+      "location": "https://imgur.com/a/dw5JWuO",
+      "mobs": [
+        "Flabébé",
+        "Floette",
+        "Florges"
+      ]
+    },
+    {
+      "name": "The Rocky Mountain",
+      "location": "https://imgur.com/a/FYqUGWs",
+      "mobs": [
+        "Larvitar",
+        "Pupitar",
+        "Tyranitar"
+      ]
+    },
+    {
+      "name": "The Fighting Dojo",
+      "location": "https://imgur.com/a/DTSPjVD",
+      "mobs": [
+        "Machop",
+        "Machoke",
+        "Machamp"
+      ]
+    },
+    {
+      "name": "The Power Plant",
+      "location": "https://imgur.com/a/71ylvsZ",
+      "mobs": [
+        "Magnemite",
+        "Magneton",
+        "Skarmory"
+      ]
+    },
+    {
+      "name": "The Sky Nest",
+      "location": "https://imgur.com/a/zr9dusV",
+      "mobs": [
+        "Pidgey",
+        "Pidgeotto",
+        "Pidgeot"
+      ]
+    },
+    {
+      "name": "The Psychic realm",
+      "location": "https://imgur.com/a/rheBd69",
+      "mobs": [
+        "Abra",
+        "Kadabra",
+        "Alakazam"
+      ]
+    },
+    {
+      "name": "The Treasure Vault",
+      "location": "https://imgur.com/a/f3auU8w",
+      "mobs": [
+        "Meowth",
+        "Persian",
+        "Tauros"
+      ]
+    },
+    {
+      "name": "The Electric Plains",
+      "location": "https://imgur.com/a/Mcc2tDO",
+      "mobs": [
+        "Mareep",
+        "Flaaffy",
+        "Ampharos"
+      ]
+    },
+    {
+      "name": "The Flooded Cavern",
+      "location": "https://imgur.com/a/8AOBeci",
+      "mobs": [
+        "Totodile",
+        "Croconaw",
+        "Feraligatr"
+      ]
+    },
+    {
+      "name": "The Big Volcano",
+      "location": "https://imgur.com/a/bZlqknr",
+      "mobs": [
+        "Cyndaquil",
+        "Quilava",
+        "Typhlosion"
+      ]
+    },
+    {
+      "name": "The Dragon's Lair",
+      "location": "https://imgur.com/a/D1UOjLy",
+      "mobs": [
+        "Dratini",
+        "Dragonair",
+        "Dragonite"
+      ]
+    },
+    {
+      "name": "The Frozen Tundra",
+      "location": "https://imgur.com/a/ca4NlMA",
+      "mobs": [
+        "Swinub",
+        "Piloswine",
+        "Lapras"
+      ]
+    },
+    {
+      "name": "The Verdant Garden",
+      "location": "https://imgur.com/a/WUFWUoC",
+      "mobs": [
+        "Chikorita",
+        "Bayleef",
+        "Meganium"
+      ]
+    },
+    {
+      "name": "The Haunted Tower",
+      "location": "https://imgur.com/a/407kGXI",
+      "mobs": [
+        "Gastly",
+        "Haunter",
+        "Gengar"
+      ]
+    },
+    {
+      "name": "The Dark Abyss",
+      "location": "https://imgur.com/a/Nv70mug",
+      "mobs": [
+        "Deino",
+        "Zweilous",
+        "Hydreigon"
+      ]
+    },
+    {
+      "name": "Desativados",
+      "location": "",
+      "mobs": []
+    },
+    {
+      "name": "Spinarak",
+      "location": "",
+      "mobs": []
+    },
+    {
+      "name": "Zubat",
+      "location": "",
+      "mobs": []
+    },
+    {
+      "name": "Steelix",
+      "location": "",
+      "mobs": []
+    },
+    {
+      "name": "Druddigon",
+      "location": "",
+      "mobs": []
+    },
+    {
+      "name": "Pinsir",
+      "location": "",
+      "mobs": []
+    }
+  ],
+  "hazardTasks": [
+    {
+      "npc": "Nerida",
+      "location": "https://imgur.com/a/xg5rMPJ",
+      "task": "6 Sh Wailord, 6 Sh Whiscash, 6 Sh Crawdaunt, 6 Sh Luvdisk, 6 Sh Clamperl"
+    },
+    {
+      "npc": "Verdra",
+      "location": "https://imgur.com/a/zvLFSgR",
+      "task": "15 Sh Roselia, 15 Sh Cradily"
+    },
+    {
+      "npc": "Rohgar",
+      "location": "https://imgur.com/a/SJ6dfJN",
+      "task": "6 Sh Mightyena, 6 Sh Zangooze, 6 Sh Seviper, 6 Sh Absol, 6 Sh Sharpedo"
+    },
+    {
+      "npc": "Draven",
+      "location": "https://imgur.com/a/UvZJqKw",
+      "task": "15 Sh Flygon, 15 Sh Salamalence"
+    },
+    {
+      "npc": "Ferris",
+      "location": "https://imgur.com/a/PKI4Fgs",
+      "task": "10 Sh Aggron, 10 Sh Mawile, 10 Sh Metagross"
+    },
+    {
+      "npc": "Talia",
+      "location": "https://imgur.com/a/G9d2mFX",
+      "task": "8 Sh Breloom, 8 Sh Shiftry, 7 Sh Cacturne, 7 Sh Tropius"
+    },
+    {
+      "npc": "Nyxen",
+      "location": "https://imgur.com/a/xSn4850",
+      "task": "10 Sh Sableye, 10 Sh Banette, 10 Sh Dusclops"
+    },
+    {
+      "npc": "Voltrix",
+      "location": "https://imgur.com/a/UanfcaO",
+      "task": "30 Sh Manectric"
+    },
+    {
+      "npc": "Glacis",
+      "location": "https://imgur.com/a/0e03YqH",
+      "task": "15 Sh Glalie, 15 Sh Walrein"
+    },
+    {
+      "npc": "Hadriel",
+      "location": "https://imgur.com/a/ocIvomr",
+      "task": "10 Sh Hariyama, 10 Sh Medicham, 10 Sh Slaking"
+    },
+    {
+      "npc": "Lucine",
+      "location": "https://imgur.com/a/aLVehVK",
+      "task": "8 Sh Linoone, 8 Sh Delcatty, 7 Sh Swellow, 7 Sh Kecleon"
+    },
+    {
+      "npc": "Veska",
+      "location": "https://imgur.com/a/IEHYSjh",
+      "task": "5 Sh Beautifly, 5 Sh Dustox, 4 Sh Masquerain, 4 Sh Ninjask, 4 Sh Volbeat, 4 Sh Ilumise, 4 Sh Shedinja"
+    },
+    {
+      "npc": "Calder",
+      "location": "https://imgur.com/a/vqSpNqd",
+      "task": "15 Sh Camerupt, 15 Sh Torkoal"
+    },
+    {
+      "npc": "Kaela",
+      "location": "https://imgur.com/a/tJym2M8",
+      "task": "10 Sh Sceptile, 10 Sh Blaziken, 10 Sh Swampert"
+    },
+    {
+      "npc": "Orlan",
+      "location": "https://imgur.com/a/Vb1w5mD",
+      "task": "15 Sh Pelipper, 15 Sh Altaria"
+    },
+    {
+      "npc": "Selene",
+      "location": "https://imgur.com/a/IWLKYmI",
+      "task": "5 Sh Gardevoir, 5 Sh Grumpig, 5 Sh Chimecho, 5 Sh Claydol, 5 Sh Lunatone, 5 Sh Solrock"
+    },
+    {
+      "npc": "Maera",
+      "location": "https://imgur.com/a/wVfbJ3e",
+      "task": "8 Sh Milotic, 8 Sh Huntail, 7 Sh Gorebyss, 7 Sh Relicanth"
+    }
+  ],
+  "gyms": [
+    {
+      "city": "Viridian",
+      "task1": "10 Shiny Nidoqueen",
+      "task2": "10 Shiny Nidoking"
+    },
+    {
+      "city": "Pewter",
+      "task1": "10 Shiny Marowak",
+      "task2": "10 Shiny Steelix"
+    },
+    {
+      "city": "Cerulean",
+      "task1": "10 Shiny Blastoise",
+      "task2": "10 Shiny Feraligatr"
+    },
+    {
+      "city": "Vermilion",
+      "task1": "10 Shiny Raichu",
+      "task2": "10 Shiny Lanturn"
+    },
+    {
+      "city": "Celadon",
+      "task1": "10 Shiny Venusaur",
+      "task2": "10 Shiny Meganium"
+    },
+    {
+      "city": "Fuchsia",
+      "task1": "10 Shiny Tentacruel",
+      "task2": "10 Shiny Muk"
+    },
+    {
+      "city": "Saffron",
+      "task1": "10 Shiny Espeon",
+      "task2": "10 Shiny Xatu"
+    },
+    {
+      "city": "Cinnabar",
+      "task1": "10 Shiny Charizard",
+      "task2": "10 Shiny Typhlosion"
+    },
+    {
+      "city": "POKEMONS DOS LÍDERES",
+      "task1": "",
+      "task2": ""
+    },
+    {
+      "city": "Viridian",
+      "task1": "Pewter",
+      "task2": "Cerulean"
+    },
+    {
+      "city": "sh Kangaskhan",
+      "task1": "sh Marowak",
+      "task2": "sh Blastoise"
+    },
+    {
+      "city": "sh Nidoking",
+      "task1": "sh Onix",
+      "task2": "sh Vaporeon"
+    },
+    {
+      "city": "sh Nidoqueen",
+      "task1": "sh Rhydon",
+      "task2": "sh Tentacruel"
+    },
+    {
+      "city": "sh Dugtrio",
+      "task1": "sh Golem",
+      "task2": "sh Feraligatr"
+    },
+    {
+      "city": "sh Persian",
+      "task1": "Aerodactyl",
+      "task2": "sh Politoed"
+    },
+    {
+      "city": "sh Rhydon",
+      "task1": "sh Steelix",
+      "task2": "sh Mantine"
+    }
+  ]
+}

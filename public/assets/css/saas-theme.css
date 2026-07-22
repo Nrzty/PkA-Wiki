@@ -1,0 +1,202 @@
+/* ==========================================
+   POKÉMON GEN 5 (UNOVA) 2D SAAS DESIGN SYSTEM
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&family=DotGothic16&family=Share+Tech+Mono:wght@400;700&display=swap');
+
+:root {
+    /* Gen 5 C-Gear Palette */
+    --pk-bg-main: #060a12;
+    --pk-bg-sidebar: #0b111e;
+    --pk-bg-card: #111a2e;
+    --pk-bg-card-inner: #080e1a;
+    --pk-bg-input: #17233b;
+    
+    /* Neon C-Gear Accents */
+    --pk-cyan-exp: #00f0ff;
+    --pk-green-hp: #22c55e;
+    --pk-yellow-gold: #fbbf24;
+    --pk-red-waste: #f43f5e;
+    --pk-purple-special: #a855f7;
+    
+    /* Pixel Borders & Shadows */
+    --pk-border-color: #1e2e4a;
+    --pk-border-active: #00f0ff;
+    --pk-box-shadow: 
+        inset 2px 2px 0 rgba(255, 255, 255, 0.08),
+        inset -2px -2px 0 rgba(0, 0, 0, 0.5),
+        0 4px 14px rgba(0, 0, 0, 0.6);
+
+    /* Text Colors */
+    --pk-text-heading: #ffffff;
+    --pk-text-body: #94a3b8;
+    --pk-text-muted: #64748b;
+
+    /* Pixel Fonts */
+    --font-pixel-heading: 'Silkscreen', 'DotGothic16', monospace;
+    --font-pixel-numbers: 'VT323', monospace;
+    --font-pixel-body: 'Share Tech Mono', monospace;
+}
+
+/* Global Reset & Strict 2D Pixel Typography */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body, input, select, option, button, textarea, label {
+    font-family: var(--font-pixel-body);
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    background-color: var(--pk-bg-main);
+    color: var(--pk-text-body);
+    font-size: 13px;
+    line-height: 1.5;
+    background-image: 
+        radial-gradient(circle at 50% 0%, rgba(0, 240, 255, 0.06) 0%, transparent 70%),
+        linear-gradient(to bottom, rgba(6, 10, 18, 0.96), rgba(6, 10, 18, 0.99));
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6, .font-pixel-title {
+    font-family: var(--font-pixel-heading) !important;
+    letter-spacing: 0.5px;
+}
+
+.font-pixel-number {
+    font-family: var(--font-pixel-numbers) !important;
+    letter-spacing: 1px;
+}
+
+/* SaaS Layout Grid */
+.saas-layout {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 100vh;
+}
+
+@media (max-width: 1024px) {
+    .saas-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.saas-main-content {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+}
+
+.saas-page-body {
+    padding: 24px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+/* 2D Retro Box */
+.saas-card {
+    background: var(--pk-bg-card);
+    border: 2px solid var(--pk-border-color);
+    border-radius: 4px;
+    box-shadow: var(--pk-box-shadow);
+    padding: 18px;
+    position: relative;
+}
+
+.saas-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--pk-border-color);
+}
+
+.saas-card-title {
+    font-family: var(--font-pixel-heading) !important;
+    font-size: 12px;
+    color: var(--pk-text-heading);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 0.5px;
+}
+
+/* 2D Retro Pixel Badges */
+.saas-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 8px;
+    font-family: var(--font-pixel-heading) !important;
+    font-size: 10px;
+    text-transform: uppercase;
+    border-radius: 2px;
+    border: 1px solid currentColor;
+}
+
+.saas-badge-success {
+    background: rgba(34, 197, 94, 0.15);
+    color: var(--pk-green-hp);
+    border-color: var(--pk-green-hp);
+}
+
+.saas-badge-danger {
+    background: rgba(244, 63, 94, 0.15);
+    color: var(--pk-red-waste);
+    border-color: var(--pk-red-waste);
+}
+
+.saas-badge-primary {
+    background: rgba(0, 240, 255, 0.15);
+    color: var(--pk-cyan-exp);
+    border-color: var(--pk-cyan-exp);
+}
+
+/* 2D Buttons */
+.saas-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    font-family: var(--font-pixel-heading) !important;
+    font-size: 10px;
+    text-transform: uppercase;
+    border-radius: 3px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.15s ease;
+    text-decoration: none;
+}
+
+.saas-btn-primary {
+    background: var(--pk-cyan-exp);
+    color: #000000;
+    border-color: #00f0ff;
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
+}
+
+.saas-btn-primary:hover {
+    background: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.7);
+}
+
+.saas-btn-secondary {
+    background: var(--pk-bg-input);
+    color: var(--pk-text-heading);
+    border-color: var(--pk-border-color);
+}
+
+.saas-btn-secondary:hover {
+    border-color: var(--pk-cyan-exp);
+    color: var(--pk-cyan-exp);
+}

@@ -1,0 +1,2558 @@
+[
+  {
+    "pokemon": "Bulbasaur",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/jcpzOgr",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ivysaur",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/XEfXuD8",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Venusaur",
+    "wildscape": "https://imgur.com/a/QZY9tMI",
+    "normal": "https://imgur.com/a/zRcrSLP",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Charmander",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/8vGvdYp",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Charmelion",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/5ZdzM08",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Charizard",
+    "wildscape": "https://imgur.com/a/thSWZiw",
+    "normal": "https://imgur.com/a/ksXMwHN",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Squirtle",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/8ZPHQzh",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Wartortle",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/wXrfm6F",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Blastoise",
+    "wildscape": "https://imgur.com/a/H98mIzg",
+    "normal": "https://imgur.com/a/o6O5mnt",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Caterpie",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/FRZPc0L",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Metapod",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/Md3zxUt",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Butterfree",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/IAhK3th",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Weedle",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/3UGhQN6",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kakuna",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/u3FmFya",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Beedrill",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/1F8OZPT",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pidgey",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ANHSsgY",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pidgeotto",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/yq5WqUg",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pidgeot",
+    "wildscape": "https://imgur.com/a/mZdWvFw",
+    "normal": "https://imgur.com/a/SmDawr1",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Rattata",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ZyszZOZ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Raticate",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ZyszZOZ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Spearow",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ANHSsgY",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Fearow",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/NVXqWOp",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ekans",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/X7pm0Qb",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Arbok",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/urtC1Gz",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pikachu",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/eMjPulX",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Raichu",
+    "wildscape": "https://imgur.com/a/clP3jSD",
+    "normal": "https://imgur.com/a/tVt9b2v",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sandshrew",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/hqHxs3c",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sandslash",
+    "wildscape": "https://imgur.com/a/d4z4t8M",
+    "normal": "https://imgur.com/a/jyNtIqk",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Nidoran female",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/fZJqgPy",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Nidorina",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/x0itz9y",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Nidoqueen",
+    "wildscape": "https://imgur.com/a/lnONjUq",
+    "normal": "Safari",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Nidoran Male",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/fZJqgPy",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Nidorino",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/x0itz9y",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Nidoking",
+    "wildscape": "https://imgur.com/a/HWxtEs3",
+    "normal": "Safari",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Clefairy",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/HipDvE8",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Clefable",
+    "wildscape": "https://imgur.com/a/sXQlso1",
+    "normal": "Escada na DG de Floette em Pewter",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Vulpix",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/G4NlFHG",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ninetales",
+    "wildscape": "https://imgur.com/a/2uMZqFZ",
+    "normal": "https://imgur.com/a/Rh21XkV",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Jigglypuff",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/HipDvE8",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Wigglytuff",
+    "wildscape": "https://imgur.com/a/FuZNCOC",
+    "normal": "Escada na DG de Folette em Pewter",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Zubat",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/RlR6LYU",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Golbat",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/uvfPxaO",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Oddish",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/2SuUURl",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Gloom",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/TaH2l6m",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Vileplume",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/iOsQeVF",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Paras",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/tv3nErv",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Parasect",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/tv3nErv",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Venonat",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/X5fPhhu",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Venomoth",
+    "wildscape": "https://imgur.com/a/pfHx2qk",
+    "normal": "https://imgur.com/a/09DbkdU",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Diglett",
+    "wildscape": "",
+    "normal": "Direita de Cerulean",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dugtrio",
+    "wildscape": "",
+    "normal": "Direita de Cerulean",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Meowth",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ZaKbHhf",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Persian",
+    "wildscape": "https://imgur.com/a/B7jUmCO",
+    "normal": "https://imgur.com/a/pCa1RXB",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Psyduck",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ndO8iRQ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Golduck",
+    "wildscape": "",
+    "normal": "https://youtu.be/jTEe_aB8h-A",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Mankey",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/4E7gOtq",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Primeape",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/4E7gOtq",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Growlithe",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/yAYRe4r",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Arcanine",
+    "wildscape": "https://imgur.com/a/NnkwV5t",
+    "normal": "https://imgur.com/a/InCkrp9",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Poliwag",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/LmUUKug",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Poliwhirl",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/4pP85lz",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Poliwrath",
+    "wildscape": "https://imgur.com/a/c9ewG6a",
+    "normal": "https://imgur.com/a/IyWzoPx",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Abra",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ekO6c8T",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kadabra",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/G7qjSsO",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Alakazam",
+    "wildscape": "https://imgur.com/a/OEmy8zV",
+    "normal": "https://imgur.com/a/n2TjM6f",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Machop",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/C6BDrQk",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Machoke",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/C6BDrQk",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Machamp",
+    "wildscape": "https://imgur.com/a/yB63tms",
+    "normal": "Norte de Lavender, último andar",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Bellsprout",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/MnFL6no",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Weepinbell",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/Xw7aLDs",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Victreebel",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/oL0tt9a",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Tentacool",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/UadRpGw",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Tentacruel",
+    "wildscape": "https://imgur.com/a/1MIh0TT",
+    "normal": "https://imgur.com/a/1MIh0TT",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Geodude",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/IhJ17iJ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Graveler",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/SHzJxH4",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Golem",
+    "wildscape": "https://imgur.com/a/rg5qYI4",
+    "normal": "https://imgur.com/a/1JOCaQq",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ponyta",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/Wj6MnzA",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Rapidash",
+    "wildscape": "https://imgur.com/a/lwqRvJB",
+    "normal": "https://imgur.com/a/wtXPt06",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Slowpoke",
+    "wildscape": "",
+    "normal": "Poço direita de Azalea",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Slowbro",
+    "wildscape": "",
+    "normal": "Poço direita de Azalea",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Magnemite",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ZNQjOvj",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Magneton",
+    "wildscape": "https://imgur.com/a/fbJrvin",
+    "normal": "https://imgur.com/a/ZNQjOvj",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Farfetch'd",
+    "wildscape": "https://imgur.com/a/mZdWvFw",
+    "normal": "Direita de Fuchsia",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Doduo",
+    "wildscape": "",
+    "normal": "Esquerda de Viridian",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dodrio",
+    "wildscape": "https://imgur.com/a/mZdWvFw",
+    "normal": "https://imgur.com/a/8rw5VI3",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Seel",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/0FU7pxA",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dewgong",
+    "wildscape": "https://imgur.com/a/AWD6nTs",
+    "normal": "https://imgur.com/a/6S3V66E",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Grimer",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/vgGrrfT",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Muk",
+    "wildscape": "https://imgur.com/a/vgGrrfT",
+    "normal": "https://imgur.com/a/vgGrrfT",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Shellder",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/mHLB6sh",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Cloyster",
+    "wildscape": "https://imgur.com/a/JxKX8lv",
+    "normal": "Ilha de gelo sudeste de Kanto",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Gastly",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/9zmYETV",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Haunter",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/WeJwwK9",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Gengar",
+    "wildscape": "https://imgur.com/a/8auiFkj",
+    "normal": "Não tem",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Onix",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/XRtE7Ns",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Drowzee",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/H8LgV6N",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Hypno",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/c500gBU",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Krabby",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/9CsLe4f",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kingler",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/RJTlGC2",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Voltorb",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ZNQjOvj",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Electrode",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ZNQjOvj",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Exeggcute",
+    "wildscape": "",
+    "normal": "Esquerda de Viridian",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Exeggutor",
+    "wildscape": "https://imgur.com/a/Jh715JE",
+    "normal": "https://imgur.com/a/oelxrIL",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Cubone",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/Q6i4UqM",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Marowak",
+    "wildscape": "https://imgur.com/a/AYaHOY2",
+    "normal": "https://imgur.com/a/VrqZwDG",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Hitmonlee",
+    "wildscape": "https://imgur.com/a/pjIUv00",
+    "normal": "Não tem",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Hitmonchan",
+    "wildscape": "https://imgur.com/a/pjIUv00",
+    "normal": "Não tem",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Lickitung",
+    "wildscape": "",
+    "normal": "Safari",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Koffing",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/vgGrrfT",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Weezing",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/vgGrrfT",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Rhyhorn",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/cPbYaoO",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Rhydon",
+    "wildscape": "https://imgur.com/a/P6cK6PD",
+    "normal": "https://imgur.com/a/sROG59a",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Chansey",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/njzmTdU",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Tangela",
+    "wildscape": "https://imgur.com/a/dtwFHj6",
+    "normal": "https://imgur.com/a/IZyOqys",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kangaskhan",
+    "wildscape": "https://imgur.com/a/j21SPSA",
+    "normal": "Safari",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Horsea",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/vl4bFGw",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Seadra",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/SBsknJ7",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Goldeen",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/0ZHbtgY",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Seaking",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/kd1pFE9",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Staryu",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/mNdE7Lo",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Starmie",
+    "wildscape": "https://imgur.com/a/ZaL8AAc",
+    "normal": "https://imgur.com/a/YOVObyR",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Mr. Mime",
+    "wildscape": "https://imgur.com/a/bIuz6Tm",
+    "normal": "https://imgur.com/a/yn32FNm",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Scyther",
+    "wildscape": "https://imgur.com/a/df36NrE",
+    "normal": "https://imgur.com/a/j21SPSA",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Jynx",
+    "wildscape": "https://imgur.com/a/3LppiO7",
+    "normal": "https://imgur.com/a/4fLbygt",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Electabuzz",
+    "wildscape": "https://imgur.com/a/clP3jSD",
+    "normal": "https://imgur.com/a/lx2xnEu",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Magmar",
+    "wildscape": "https://imgur.com/a/TykewxH",
+    "normal": "Esquerda do CP de Cinnabar",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Pinsir",
+    "wildscape": "https://imgur.com/a/T3rOBjE",
+    "normal": "https://imgur.com/a/Q0Pn5Tv",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Tauros",
+    "wildscape": "https://imgur.com/a/j21SPSA",
+    "normal": "Safari",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Magikarp",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/kMnqXdd",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Gyarados",
+    "wildscape": "https://imgur.com/a/mfds9di",
+    "normal": "https://imgur.com/a/dvZETth",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Lapras",
+    "wildscape": "https://imgur.com/a/ca4NlMA",
+    "normal": "https://imgur.com/a/gB97GTZ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ditto",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Eevee",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/dJnqJtS",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Vaporeon",
+    "wildscape": "https://imgur.com/a/RI7U1mv",
+    "normal": "https://imgur.com/a/rzkzhzF",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Jolteon",
+    "wildscape": "https://imgur.com/a/clP3jSD",
+    "normal": "https://imgur.com/a/tVt9b2v",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Flareon",
+    "wildscape": "https://imgur.com/a/0QTUhoj",
+    "normal": "https://imgur.com/a/ifO0TRh",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Porygon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Omanyte",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/lrEa6jJ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Omastar",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/lrEa6jJ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kabuto",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/hGRDfmM",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kabutops",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/hGRDfmM",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Aerodactyl",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Snorlax",
+    "wildscape": "https://imgur.com/a/j21SPSA",
+    "normal": "https://imgur.com/a/gFsPWgx",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Articuno",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Zapdos",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Moltres",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dratini",
+    "wildscape": "",
+    "normal": "Ilha de gelo sudeste de Kanto",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dragonair",
+    "wildscape": "https://imgur.com/a/P4wh1Pv",
+    "normal": "Ilha de gelo sudeste de Kanto",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Dragonite",
+    "wildscape": "https://imgur.com/a/eJHK8SE",
+    "normal": "https://imgur.com/a/U3QIuQB",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Mewtwo",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Mew",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Chikorita",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/INejCDG",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Bayleef",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/FQ8roQ4",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Meganium",
+    "wildscape": "https://imgur.com/uw0XICj",
+    "normal": "https://imgur.com/a/iHrZsw8",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Cyndaquil",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/PjJgh5m",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Quilava",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/PjJgh5m",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Typhlosion",
+    "wildscape": "https://imgur.com/a/nmnNuO5",
+    "normal": "https://imgur.com/a/yhVaW4Z",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Totodile",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/Oaet1M6",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Croconaw",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/Pc6sqFF",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Feraligatr",
+    "wildscape": "https://imgur.com/a/H98mIzg",
+    "normal": "https://imgur.com/a/wpVvk3n",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sentret",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ScBW2W0",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Furret",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/9Tbj4NB",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Hoothoot",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/xxiIVMq",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Noctowl",
+    "wildscape": "https://imgur.com/a/6DevZes",
+    "normal": "https://imgur.com/a/k0zFzjl",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ledyba",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/h0IZeRQ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ledian",
+    "wildscape": "",
+    "normal": "Esquerda de Ecruteak",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Spinarak",
+    "wildscape": "",
+    "normal": "Norte de Olivine",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ariados",
+    "wildscape": "",
+    "normal": "Norte de Olivine",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Crobat",
+    "wildscape": "https://imgur.com/a/DgtNeZR",
+    "normal": "https://imgur.com/a/kAVI10S",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Chinchou",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/h2WnRle",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Lanturn",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/h2WnRle",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pichu",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/owJDq0n",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Cleffa",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/wFWndAk",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Igglybuff",
+    "wildscape": "",
+    "normal": "Ilha direita de Fuchsia",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Togepi",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/4Gfcwjm",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Togetic",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/4Gfcwjm",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Natu",
+    "wildscape": "",
+    "normal": "Ilha norte de Ecruteak",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Xatu",
+    "wildscape": "https://imgur.com/a/46mYVO7",
+    "normal": "https://imgur.com/a/yVLhMR7",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Mareep",
+    "wildscape": "",
+    "normal": "Norte de Olivine",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Flaaffy",
+    "wildscape": "",
+    "normal": "Norte de Olivine",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ampharos",
+    "wildscape": "https://imgur.com/a/O7GKc00",
+    "normal": "Norte de Olivine",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Bellossom",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/y1nJZLe",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Marill",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/3YGU4BO",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Azumarill",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/3YGU4BO",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sudowoodo",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Politoed",
+    "wildscape": "https://imgur.com/a/zMl0ekj",
+    "normal": "https://imgur.com/a/zMl0ekj",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Hoppip",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/xTyMEaj",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Skiploom",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/ourpstD",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Jumpluff",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/zyv2Y81",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Aipom",
+    "wildscape": "",
+    "normal": "Direita de Mahogany",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sunkern",
+    "wildscape": "",
+    "normal": "Nordeste de Olivine",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sunflora",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/EpRy5tT",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Yanma",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/0GZB0Pc",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Wooper",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/zU19ndv",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Quagsire",
+    "wildscape": "https://imgur.com/a/mXj9hj8",
+    "normal": "https://imgur.com/a/RYNQ8l0",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Espeon",
+    "wildscape": "https://imgur.com/a/CkBSqXN",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Umbreon",
+    "wildscape": "https://imgur.com/a/CkBSqXN",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Murkrow",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/jYvUp9l",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Slowking",
+    "wildscape": "https://imgur.com/a/XUZFbv9",
+    "normal": "https://imgur.com/a/XUZFbv9",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Misdreavus",
+    "wildscape": "https://imgur.com/a/xfYPzTw",
+    "normal": "https://youtu.be/zipnyzf5caE",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Unown",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Wobbuffet",
+    "wildscape": "https://imgur.com/a/ZlGOsvk",
+    "normal": "https://imgur.com/a/l7MbVV5",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Girafarig",
+    "wildscape": "https://imgur.com/a/6m4rkdL",
+    "normal": "https://imgur.com/a/ZlGOsvk",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pineco",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/AgaCXsX",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Forretress",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/X4CH3uc",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dunsparce",
+    "wildscape": "",
+    "normal": "Direita de Mahogany",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Gligar",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/wljXV9h",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Steelix",
+    "wildscape": "https://imgur.com/a/GWp5vC7",
+    "normal": "https://imgur.com/a/HDUZnBJ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Snubbull",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/i2zVgop",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Granbull",
+    "wildscape": "https://imgur.com/a/ubd3F1A",
+    "normal": "https://imgur.com/a/6k6J7No",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Qwilfish",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/fmnPze7",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Scizor",
+    "wildscape": "https://imgur.com/a/TXJL5sM",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Shuckle",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/jom11IM",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Heracross",
+    "wildscape": "https://imgur.com/a/Cpi5yCV",
+    "normal": "https://imgur.com/a/zRWr3Ry",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sneasel",
+    "wildscape": "",
+    "normal": "Andando Norte do CP de Blackthorn",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Teddiursa",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/K1wNTv6",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ursaring",
+    "wildscape": "https://imgur.com/a/nBXkwSw",
+    "normal": "https://imgur.com/a/K1wNTv6",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Slugma",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/PjJgh5m",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Magcargo",
+    "wildscape": "https://imgur.com/a/PjJgh5m",
+    "normal": "https://imgur.com/a/FSCg92Z",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Swinub",
+    "wildscape": "",
+    "normal": "Andando Norte do CP de Blackthorn",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Piloswine",
+    "wildscape": "https://imgur.com/a/f5KRTsE",
+    "normal": "https://imgur.com/a/VfulNAF",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Corsola",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/SBsknJ7",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Remoraid",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/SBsknJ7",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Octillery",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/SBsknJ7",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Delibird",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/EDtI5vP",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Mantine",
+    "wildscape": "https://imgur.com/a/H98mIzg",
+    "normal": "https://imgur.com/a/SBsknJ7",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Skarmory",
+    "wildscape": "https://imgur.com/a/otQbKEE",
+    "normal": "https://imgur.com/a/EBb46PO",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Houndour",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/PjJgh5m",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Houndoom",
+    "wildscape": "https://imgur.com/a/kUQvKbL",
+    "normal": "https://imgur.com/a/MjvZQ35",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kingdra",
+    "wildscape": "https://imgur.com/a/W6HZl3X",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Phanpy",
+    "wildscape": "",
+    "normal": "Esquerda de Cianwood",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Donphan",
+    "wildscape": "https://imgur.com/a/70P2Qxv",
+    "normal": "https://imgur.com/a/DKLY2JN",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Porygon2",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Stantler",
+    "wildscape": "",
+    "normal": "Norte de Olivine",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Smeargle",
+    "wildscape": "https://imgur.com/a/vlWgMyH",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Tyrogue",
+    "wildscape": "",
+    "normal": "Sul de Cherrygrove",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Hitmontop",
+    "wildscape": "https://imgur.com/a/30cn4iq",
+    "normal": "Sul de Cherrygrove",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Smoochum",
+    "wildscape": "",
+    "normal": "Ilha de gelo sudeste de Kanto",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Elekid",
+    "wildscape": "",
+    "normal": "Direita de Ecruteak",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Magby",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/kShgmOK",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Miltank",
+    "wildscape": "https://imgur.com/a/doQnA6i",
+    "normal": "https://imgur.com/a/xxiIVMq",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Blissey",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Raikou",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Entei",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Suicune",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Larvitar",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/SJntAUa",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pupitar",
+    "wildscape": "https://imgur.com/a/SJntAUa",
+    "normal": "https://imgur.com/a/SJntAUa",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Tyranitar",
+    "wildscape": "https://imgur.com/a/oEyaCY3",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Lugia",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Ho-oh",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Celebi",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Treecko",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/QwRNjsJ"
+  },
+  {
+    "pokemon": "Grovyle",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/plu4yw9"
+  },
+  {
+    "pokemon": "Sceptile",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/0NfZ1UB"
+  },
+  {
+    "pokemon": "Torchic",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/H8eBhUD"
+  },
+  {
+    "pokemon": "Combusken",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/WaCvBxT"
+  },
+  {
+    "pokemon": "Blaziken",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/Z1blUfu"
+  },
+  {
+    "pokemon": "Mudkip",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/sZjLUro"
+  },
+  {
+    "pokemon": "Marshtomp",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/7Nmijrk"
+  },
+  {
+    "pokemon": "Swampert",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/ZZR9q3t"
+  },
+  {
+    "pokemon": "Poochyena",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/AV1brbq"
+  },
+  {
+    "pokemon": "Mightyena",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/TtFAFi8"
+  },
+  {
+    "pokemon": "Zigzagoon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/WBUCnKo"
+  },
+  {
+    "pokemon": "Linoone",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/OZ3NIfX"
+  },
+  {
+    "pokemon": "Wurmple",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/EPQWSoP"
+  },
+  {
+    "pokemon": "Silcoon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/EPQWSoP"
+  },
+  {
+    "pokemon": "Beautifly",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/vePSZZs"
+  },
+  {
+    "pokemon": "Cascoon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/EPQWSoP"
+  },
+  {
+    "pokemon": "Dustox",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/aa8JVeg"
+  },
+  {
+    "pokemon": "Lotad",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/H3DeAbj"
+  },
+  {
+    "pokemon": "Lombre",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/UH76hUF"
+  },
+  {
+    "pokemon": "Ludicolo",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/uSuyBkT"
+  },
+  {
+    "pokemon": "Seedot",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/ddPPOJp"
+  },
+  {
+    "pokemon": "Nuzleaf",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/BlSbyDr"
+  },
+  {
+    "pokemon": "Shiftry",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/d9DZYAm"
+  },
+  {
+    "pokemon": "Taillow",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/PywbkCI"
+  },
+  {
+    "pokemon": "Swellow",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/zWjp1is"
+  },
+  {
+    "pokemon": "Wingull",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/mQzmvVE"
+  },
+  {
+    "pokemon": "Pelipper",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/9ny4RTg"
+  },
+  {
+    "pokemon": "Ralts",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/HeG92xQ"
+  },
+  {
+    "pokemon": "Kirlia",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/Duh5van"
+  },
+  {
+    "pokemon": "Gardevoir",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/Duh5van"
+  },
+  {
+    "pokemon": "Surskit",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/hupWoKE"
+  },
+  {
+    "pokemon": "Masquerain",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/A6mD163"
+  },
+  {
+    "pokemon": "Shroomish",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/ASbhmgA"
+  },
+  {
+    "pokemon": "Breloom",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/xkbItkt"
+  },
+  {
+    "pokemon": "Slakoth",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/ISjWYSS"
+  },
+  {
+    "pokemon": "Vigoroth",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/zBv5poV"
+  },
+  {
+    "pokemon": "Slaking",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/JFAXd2m"
+  },
+  {
+    "pokemon": "Nincada",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/lbHpkKV"
+  },
+  {
+    "pokemon": "Ninjask",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/J42Cek5"
+  },
+  {
+    "pokemon": "Shedinja",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/LUgy00h"
+  },
+  {
+    "pokemon": "Whismur",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/UOLx5iS"
+  },
+  {
+    "pokemon": "Loudred",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/9hx1oWG"
+  },
+  {
+    "pokemon": "Exploud",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/WTFRBwz"
+  },
+  {
+    "pokemon": "Makuhita",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/aTDa0zK"
+  },
+  {
+    "pokemon": "Hariyama",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/ywTJuVx"
+  },
+  {
+    "pokemon": "Azurill",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/GKSI8P8"
+  },
+  {
+    "pokemon": "Nosepass",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/idVWM4R"
+  },
+  {
+    "pokemon": "Skitty",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/HXpaVFd"
+  },
+  {
+    "pokemon": "Delcatty",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/PC3fNSZ"
+  },
+  {
+    "pokemon": "Sableye",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/cI3PbPr"
+  },
+  {
+    "pokemon": "Mawile",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/odInvRR"
+  },
+  {
+    "pokemon": "Aron",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/dsmbUWE"
+  },
+  {
+    "pokemon": "Lairon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/6drUaI7"
+  },
+  {
+    "pokemon": "Aggron",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/cJndpSb"
+  },
+  {
+    "pokemon": "Meditite",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/0irrv1r"
+  },
+  {
+    "pokemon": "Medicham",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/0irrv1r"
+  },
+  {
+    "pokemon": "Electrike",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/WJui6MS"
+  },
+  {
+    "pokemon": "Manectric",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/OoNfzDJ"
+  },
+  {
+    "pokemon": "Plusle",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/6gftpgd"
+  },
+  {
+    "pokemon": "Minun",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/6gftpgd"
+  },
+  {
+    "pokemon": "Volbeat",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/WCp8TTD"
+  },
+  {
+    "pokemon": "Illumise",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/WCp8TTD"
+  },
+  {
+    "pokemon": "Roselia",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/Dv4T5af"
+  },
+  {
+    "pokemon": "Gulpin",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/OZOu6rY"
+  },
+  {
+    "pokemon": "Swalot",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/CVYjLFv"
+  },
+  {
+    "pokemon": "Carvanha",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/waSih15"
+  },
+  {
+    "pokemon": "Sharpedo",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/xEQLyNo"
+  },
+  {
+    "pokemon": "Wailmer",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/2m6nCb5"
+  },
+  {
+    "pokemon": "Wailord",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/2m6nCb5"
+  },
+  {
+    "pokemon": "Numel",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/oweq0Ji"
+  },
+  {
+    "pokemon": "Camerupt",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/a8pfzjH"
+  },
+  {
+    "pokemon": "Torkoal",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/KBxrXSg"
+  },
+  {
+    "pokemon": "Spoink",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/TGgvFue"
+  },
+  {
+    "pokemon": "Grumpig",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/sL7iPRj"
+  },
+  {
+    "pokemon": "Spinda",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/seJsd66"
+  },
+  {
+    "pokemon": "Trapinch",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/jDK1dA0"
+  },
+  {
+    "pokemon": "Vibrava",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/OAkNAlc"
+  },
+  {
+    "pokemon": "Flygon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/frxHhRk"
+  },
+  {
+    "pokemon": "Cacnea",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/hoA3sFt"
+  },
+  {
+    "pokemon": "Cacturne",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/DRfmDZB"
+  },
+  {
+    "pokemon": "Swablu",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/4BU3DIw"
+  },
+  {
+    "pokemon": "Altaria",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/4BU3DIw"
+  },
+  {
+    "pokemon": "Zangoose",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/NfMKEg7"
+  },
+  {
+    "pokemon": "Seviper",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/l3lliRe"
+  },
+  {
+    "pokemon": "Lunatone",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/NUmiPTH"
+  },
+  {
+    "pokemon": "Solrock",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/eWSLlta"
+  },
+  {
+    "pokemon": "Barboach",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/pCVvQWa"
+  },
+  {
+    "pokemon": "Whiscash",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/AfWRHhd"
+  },
+  {
+    "pokemon": "Corphish",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/5Ljg7sC"
+  },
+  {
+    "pokemon": "Crawdaunt",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/5Ljg7sC"
+  },
+  {
+    "pokemon": "Baltoy",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/8EPyq93"
+  },
+  {
+    "pokemon": "Claydol",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/FaZB45d"
+  },
+  {
+    "pokemon": "Lileep",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Cradily",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/zziX3N4"
+  },
+  {
+    "pokemon": "Anorith",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/xG6MiHI"
+  },
+  {
+    "pokemon": "Armaldo",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/xG6MiHI"
+  },
+  {
+    "pokemon": "Feebas",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/4Ovdko8"
+  },
+  {
+    "pokemon": "Milotic",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/4Ovdko8"
+  },
+  {
+    "pokemon": "Castform",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/Ts9I3R9"
+  },
+  {
+    "pokemon": "Kecleon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/8sxx7sN"
+  },
+  {
+    "pokemon": "Shuppet",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/OahinY3"
+  },
+  {
+    "pokemon": "Banette",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/JL6EoDR"
+  },
+  {
+    "pokemon": "Duskull",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/S4yJs5f"
+  },
+  {
+    "pokemon": "Dusclops",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/625I8kI"
+  },
+  {
+    "pokemon": "Tropius",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/9vbSqES"
+  },
+  {
+    "pokemon": "Chimecho",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/SGKMzoy"
+  },
+  {
+    "pokemon": "Absol",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/bKY4IH1"
+  },
+  {
+    "pokemon": "Wynaut",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/P3Yij7o"
+  },
+  {
+    "pokemon": "Snorunt",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/zoIbYgW"
+  },
+  {
+    "pokemon": "Glalie",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/zeIeMhU"
+  },
+  {
+    "pokemon": "Spheal",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Sealeo",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Walrein",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/MtwwL6b"
+  },
+  {
+    "pokemon": "Clamperl",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/3by4nDT"
+  },
+  {
+    "pokemon": "Huntail",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/xi7IxsL"
+  },
+  {
+    "pokemon": "Gorebyss",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/dtnPZxU"
+  },
+  {
+    "pokemon": "Relicanth",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/RVcmBFH"
+  },
+  {
+    "pokemon": "Luvdisc",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/HpHEs6t"
+  },
+  {
+    "pokemon": "Bagon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/JWeTEEf"
+  },
+  {
+    "pokemon": "Shelgon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/x6vRELh"
+  },
+  {
+    "pokemon": "Salamence",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/c60bAOF"
+  },
+  {
+    "pokemon": "Beldum",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/rQJH8mB"
+  },
+  {
+    "pokemon": "Metang",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/rQJH8mB"
+  },
+  {
+    "pokemon": "Metagross",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/rQJH8mB"
+  },
+  {
+    "pokemon": "Regirock",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Regice",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Registeel",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Latios",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Latias",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Kyogre",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Groudon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Rayquaza",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Jirachi",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Deoxys",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Turtwig",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/MqC3Zcx",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Grotle",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/FnOsG7p",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Torterra",
+    "wildscape": "https://imgur.com/a/OSpmhX3",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Chimchar",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/FaS0Gng",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Monferno",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/trDdCP1",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Infernape",
+    "wildscape": "https://imgur.com/a/wmqPdfw",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Shinx",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/f1Qf5nZ",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Luxio",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/UahO6zW",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Luxray",
+    "wildscape": "https://imgur.com/a/L0bj8Vd",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Cranidos",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Rampardos",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Pachirisu",
+    "wildscape": "https://imgur.com/a/RzUEzwM",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Lopuny",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Riolu",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/m5Tr8hw",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Lucario",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Croagunk",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Toxicroak",
+    "wildscape": "https://imgur.com/a/voSoRee",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Abomasnow",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/3Axl08R"
+  },
+  {
+    "pokemon": "Rhyperior",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Tangrowth",
+    "wildscape": "https://imgur.com/a/6PD5gEv",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Leafeon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Glaceon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Gliscor",
+    "wildscape": "https://imgur.com/a/7Oi6jPs",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dusknoir",
+    "wildscape": "https://imgur.com/a/DMCBxm0",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Audino",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/3Axl08R"
+  },
+  {
+    "pokemon": "Scolipede",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/3Axl08R"
+  },
+  {
+    "pokemon": "Trubbish",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/TvxHyi5",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Garbodor",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Druddigon",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Deino",
+    "wildscape": "",
+    "normal": "DG de Deino",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Zweilous",
+    "wildscape": "",
+    "normal": "DG de Zweilous",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Hydreigon",
+    "wildscape": "https://imgur.com/a/tkRwGdL",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Flabébé",
+    "wildscape": "",
+    "normal": "DG de Flabébé",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Floette",
+    "wildscape": "",
+    "normal": "DG de Folette",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Florges",
+    "wildscape": "https://imgur.com/a/dHnsWqn",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Skiddo",
+    "wildscape": "",
+    "normal": "https://imgur.com/a/F5s8G9v",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Gogoat",
+    "wildscape": "https://imgur.com/a/yMA3Qn2",
+    "normal": "",
+    "hoenn": ""
+  },
+  {
+    "pokemon": "Dragalge",
+    "wildscape": "",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/3Axl08R"
+  },
+  {
+    "pokemon": "Sylveon",
+    "wildscape": "https://imgur.com/a/LR5ibxC",
+    "normal": "",
+    "hoenn": "https://imgur.com/a/wFcUcVR"
+  },
+  {
+    "pokemon": "Mimikyu",
+    "wildscape": "https://imgur.com/a/tBNDQGq",
+    "normal": "",
+    "hoenn": ""
+  }
+]
